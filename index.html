@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escala 5x2 para empregada doméstica</title>
+<meta name="claude:search" content="Perguntas e respostas sobre a escala 5x2 e a jornada de 42 horas no emprego doméstico. O leitor filtra por tema e clica em cada pergunta para abrir a resposta.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<style>
+:root{--azul:#1B4E8C;--cinza:#A3A3A3;--texto:#2D3748}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--texto);font:16px/1.6 Inter,system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--cinza);padding:20px 0}
+.marca{font-weight:700;color:var(--azul);margin-bottom:16px}
+h1{font-size:1.7rem;line-height:1.25;color:var(--azul);margin:0 0 8px}
+header p{margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--azul);outline-offset:2px}
+.barra{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 12px}
+.f,.acao{border:1px solid var(--azul);background:#fff;color:var(--azul);border-radius:6px;padding:8px 14px;min-height:44px}
+.f[aria-pressed=true]{background:var(--azul);color:#fff}
+.acao{border-color:var(--cinza)}
+.item{border:1px solid var(--cinza);border-radius:8px;margin:10px 0;overflow:hidden}
+h2{margin:0;font-size:1rem}
+.q{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;color:var(--azul);border:0;padding:14px 16px;font-weight:600}
+.q[aria-expanded=true]{background:var(--azul);color:#fff}
+.sinal::before{content:"+";font-size:1.4rem;line-height:1}
+.q[aria-expanded=true] .sinal::before{content:"\2212"}
+.a{padding:4px 16px}
+.js .a{display:none}
+.js .a.aberta{display:block}
+[hidden]{display:none!important}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9rem}
+th{background:var(--azul);color:#fff;text-align:left}
+th,td{border:1px solid var(--cinza);padding:6px 8px}
+.nota{border-left:4px solid var(--azul);padding-left:12px}
+@media(max-width:480px){table{font-size:.8rem}th,td{padding:5px 4px}}
+@media print{.barra{display:none}.js .a{display:block}.item{break-inside:avoid}}
+</style></head><body>
+<header><div class="wrap"><div class="marca">Gustavo Menezes</div>
+<h1>Escala 5x2 para empregada doméstica: perguntas e respostas</h1>
+<p>Desde 16/12/2026 valem as novas regras da Emenda Constitucional 141/2026, que alcançam também o emprego doméstico com carteira assinada, inclusive babás e cuidadoras. Toque em uma pergunta para ver a resposta.</p></div></header>
+<main class="wrap">
+<div class="barra" role="group" aria-label="Filtrar por tema"><button type="button" class="f" data-f="todas" aria-pressed="true">Todas</button><button type="button" class="f" data-f="mudanca" aria-pressed="false">O que muda</button><button type="button" class="f" data-f="jornada" aria-pressed="false">Jornada</button><button type="button" class="f" data-f="folgas" aria-pressed="false">Folgas</button><button type="button" class="f" data-f="valores" aria-pressed="false">Valores</button><button type="button" class="f" data-f="controle" aria-pressed="false">Ponto e providências</button></div>
+<div class="barra"><button type="button" class="acao" id="abrir">Abrir todas</button><button type="button" class="acao" id="fechar">Fechar todas</button></div>
+<section class="item" data-cat="mudanca"><h2><button class="q" type="button" id="b1" aria-expanded="false" aria-controls="r1"><span>O que muda, em resumo?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r1" role="region" aria-labelledby="b1"><p>A empregada passa a ter <strong>dois dias de folga por semana</strong>, de 24 horas consecutivas cada, sendo um deles preferencialmente no domingo.</p>
+<p>A jornada semanal máxima cai de 44 para <strong>42 horas</strong>, sem redução de salário.</p></div></section><section class="item" data-cat="jornada"><h2><button class="q" type="button" id="b2" aria-expanded="false" aria-controls="r2"><span>Até quando valem as 42 horas?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r2" role="region" aria-labelledby="b2"><table><thead><tr><th>Período</th><th>Limite semanal</th></tr></thead><tbody>
+<tr><td>De 16/12/2026 a 15/12/2027</td><td>42 horas</td></tr><tr><td>A partir de 16/12/2027</td><td>40 horas, com no máximo 8 horas por dia</td></tr></tbody></table></div></section><section class="item" data-cat="jornada"><h2><button class="q" type="button" id="b3" aria-expanded="false" aria-controls="r3"><span>Como distribuo as 42 horas em cinco dias?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r3" role="region" aria-labelledby="b3"><p>Dividindo por cinco, chega-se a <strong>8h24 por dia</strong>. Exemplo: entrada às 8h, uma hora de almoço e saída às 17h24.</p>
+<p>Até 15/12/2027, os 24 minutos acima de 8 horas não geram hora extra automática, conforme decisão do STF sobre a transição.</p>
+<p class="nota"><strong>Atenção:</strong> essa permissão vale quando não houver acordo ou convenção coletiva celebrado até 15/12/2026. Se existir convenção dos empregados domésticos na sua região, confira o que ela determina.</p></div></section><section class="item" data-cat="folgas"><h2><button class="q" type="button" id="b4" aria-expanded="false" aria-controls="r4"><span>As duas folgas têm de ser sábado e domingo?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r4" role="region" aria-labelledby="b4"><p>Não necessariamente. São dois repousos de 24 horas consecutivas em cada semana, um deles preferencialmente no domingo.</p>
+<p>Os dias podem ser combinados com a empregada. O ideal é deixá-los fixos e registrados por escrito.</p></div></section><section class="item" data-cat="valores"><h2><button class="q" type="button" id="b5" aria-expanded="false" aria-controls="r5"><span>Como fica o valor da hora e da hora extra?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r5" role="region" aria-labelledby="b5"><p>O divisor é o número usado para transformar o salário mensal em valor por hora. Exemplo com salário fictício de R$&nbsp;2.000,00 e hora extra com adicional de 50%:</p>
+<table><thead><tr><th>Período</th><th>Divisor</th><th>Hora normal</th><th>Hora extra</th></tr></thead><tbody>
+<tr><td>Até 15/12/2026</td><td>220</td><td>R$&nbsp;9,09</td><td>R$&nbsp;13,64</td></tr>
+<tr><td>De 16/12/2026 a 15/12/2027</td><td>210</td><td>R$&nbsp;9,52</td><td>R$&nbsp;14,29</td></tr>
+<tr><td>A partir de 16/12/2027</td><td>200</td><td>R$&nbsp;10,00</td><td>R$&nbsp;15,00</td></tr></tbody></table>
+<p>A hora noturna também passa a ser calculada com o novo divisor.</p></div></section><section class="item" data-cat="controle"><h2><button class="q" type="button" id="b6" aria-expanded="false" aria-controls="r6"><span>O registro de ponto é obrigatório?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r6" role="region" aria-labelledby="b6"><p><strong>Sim.</strong> A Lei Complementar 150/2015 (art. 12) exige o registro do horário de trabalho por meio manual, mecânico ou eletrônico. Anote entrada, saída e intervalo todos os dias.</p>
+<p>Sem o registro, a Justiça tende a aceitar como verdadeira a jornada que a empregada alegar.</p></div></section><section class="item" data-cat="folgas"><h2><button class="q" type="button" id="b7" aria-expanded="false" aria-controls="r7"><span>Posso usar uma diarista para cobrir as folgas?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r7" role="region" aria-labelledby="b7"><p>Pode, com cuidado. Em regra, quem trabalha até 2 dias por semana na mesma casa é diarista autônoma.</p>
+<p>A partir do terceiro dia semanal na mesma residência, com os demais requisitos do vínculo, a lei a considera empregada doméstica, com todos os direitos.</p></div></section><section class="item" data-cat="controle"><h2><button class="q" type="button" id="b8" aria-expanded="false" aria-controls="r8"><span>O que devo fazer agora?</span><span class="sinal" aria-hidden="true"></span></button></h2><div class="a" id="r8" role="region" aria-labelledby="b8"><ul class="check">
+<li>Converse com a empregada e defina quais serão as duas folgas semanais.</li>
+<li>Passe a registrar o ponto todos os dias, se ainda não registra.</li>
+<li>Calcule as horas extras com o divisor 210 a partir de 16/12/2026.</li>
+<li>Verifique se há convenção coletiva dos domésticos na sua região.</li></ul></div></section>
+</main>
+<script>
+document.documentElement.classList.add('js');
+const qs=[...document.querySelectorAll('.q')],fs=[...document.querySelectorAll('.f')],its=[...document.querySelectorAll('.item')];
+function abre(b,v){b.setAttribute('aria-expanded',v);document.getElementById(b.getAttribute('aria-controls')).classList.toggle('aberta',v)}
+qs.forEach(b=>b.onclick=()=>abre(b,b.getAttribute('aria-expanded')!=='true'));
+document.getElementById('abrir').onclick=()=>qs.forEach(b=>abre(b,true));
+document.getElementById('fechar').onclick=()=>qs.forEach(b=>abre(b,false));
+fs.forEach(f=>f.onclick=()=>{fs.forEach(x=>x.setAttribute('aria-pressed',x===f));its.forEach(i=>i.hidden=f.dataset.f!=='todas'&&i.dataset.cat!==f.dataset.f)});
+</script></body></html>
